@@ -1,0 +1,21 @@
+.stat-label { font-size:0.72rem; text-transform:uppercase; letter-spacing:0.07em; color:var(--text-muted); font-weight:600; margin-bottom:8px; }
+.stat-val { font-family:var(--font-display); font-size:2.1rem; font-weight:700; letter-spacing:-0.03em; line-height:1; }
+.stat-sub { font-size:0.75rem; color:var(--text-muted); margin-top:5px; }
+
+.acc-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(230px,1fr)); gap:16px; margin-bottom:32px; }
+
+.acc-card { display:flex; flex-direction:column; gap:7px; }
+.acc-card:hover { transform:translateY(-2px); box-shadow:var(--shadow-md); border-color:var(--border-focus); }
+.acc-card-top { display:flex; align-items:center; justify-content:space-between; margin-bottom:2px; }
+.acc-icon { font-size:1.3rem; color:var(--accent-light); }
+.acc-id { font-size:0.75rem; color:var(--text-muted); font-family:monospace; letter-spacing:0.1em; }
+.acc-balance { font-family:var(--font-display); font-size:1.7rem; font-weight:700; letter-spacing:-0.03em; min-height:36px; display:flex; align-items:center; }
+.acc-currency { font-size:0.72rem; text-transform:uppercase; letter-spacing:0.07em; color:var(--text-muted); }
+.acc-actions { display:flex; gap:8px; margin-top:6px; padding-top:12px; border-top:1px solid var(--border); }
+
+.quick-section { margin-top:28px; }
+.quick-card { display:flex; align-items:center; gap:14px; transition:all var(--t); }
+.quick-card:hover { transform:translateY(-2px); box-shadow:var(--shadow-md); }
+.quick-icon { width:42px; height:42px; border-radius:var(--r-md); background:var(--accent-dim); color:var(--accent-light); display:flex; align-items:center; justify-content:center; font-size:1.2rem; flex-shrink:0; }
+.quick-title { font-size:0.92rem; font-weight:600; color:var(--text-primary); }
+.quick-sub { font-size:0.78rem; color:var(--text-muted); margin-top:2px; }
